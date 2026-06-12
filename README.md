@@ -1,6 +1,8 @@
 # backtestbay-strategies
 
-Public TradingView Pine Script strategies tested and shared by Backtestbay / @TheTradingant.
+Community TradingView Pine Script strategies, backtested and shared by Backtestbay / @TheTradingant.
+
+These scripts were not written by us — they're community scripts we found, ran through our standardized backtest format, and are sharing here since the original TradingView pages could no longer be found.
 
 ## Available scripts
 
